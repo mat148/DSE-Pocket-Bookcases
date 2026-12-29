@@ -2,9 +2,9 @@
   "api": 1,
   "id": "pocket-bookcases",
   "name": "Pocket Bookcases",
-  "version": "4.0.0-alpha.3",
+  "version": "4.0.0-alpha.4",
   "author": "mat148",
-  "description": "Craft a 48-slot storage container at the anvil with an Iron Ingot and a Hefty Stick. Place it in the Pocket Dimension. Requires the isolated DSE Content test profile.",
+  "description": "Craft a 48-slot storage container at the anvil with an Iron Ingot and a Hefty Stick. Place it in the Pocket Dimension. Use Launch game in DSE 0.40.0-alpha.3 for existing saves.",
   "permissions": [
     "storage.container"
   ],

@@ -1,19 +1,17 @@
-# Pocket Bookcases 4.0.0-alpha.3
+# Pocket Bookcases 4.0.0-alpha.4
 
-This mod supplies the item, anvil recipe, artwork and Lua registration in one DSE ZIP. It uses the generic storage API in DSE 0.39.0-alpha.2 or later. Use a new disposable character in the prepared CrossOver profile. Keep Steam campaigns separate.
-
-**Offline development preview only.** Requires Conquest of the Wizardlands and a [prepared CrossOver Content test profile](https://github.com/mat148/DSE/blob/main/docs/PLAYTEST-039.md). A normal Steam launch cannot load this recipe. Back up saves and DSE Data together. Keep the exact package with its saves. Full transfer and recovery testing on this content path remains pending.
+Craft a portable 48-slot bookcase and place it in the Pocket Dimension. The item, anvil recipe, artwork and Lua registration ship together in one ZIP. Requires Conquest of the Wizardlands.
 
 ## Get the mod
 
-In the isolated profile only, use **Add ZIP** with the [built package](BUILD.md). Inspect **Details** before enabling. Use the refresh icon to check the public repository. Version checks include prereleases. Keep the old ZIP before updating manually.
+Use [DSE 0.40.0-alpha.3](https://github.com/mat148/DSE/releases/tag/v0.40.0-alpha.3) for automatic recipe migration on supported existing saves. This release updates the instructions and mod description. The recipe and gameplay files are unchanged from alpha.3.
 
-See [DSE safety and reporting](https://github.com/mat148/DSE/blob/main/SECURITY.md).
+**Experimental campaign support.** Pause Steam Cloud, use copied saves and back up your profile, Mods and DSE Data together. DSE checks all supported characters before launch. Keep the same native packages enabled when reloading. Read the [campaign guide](https://github.com/mat148/DSE/blob/main/docs/CAMPAIGNS.md) before upgrading.
 
-1. With DSE closed, run `open ~/Applications/DSE.app --args --content-preview` from Terminal. Add the ZIP, enable it and click **Launch game**. Choose **Start DSE** at the main menu. Create a fresh character. Keep the same content enabled when reloading. No Dredmor mod launcher entry is required.
+1. Close Dredmor. In DSE, use **Add ZIP** with the [Pocket Bookcases player ZIP](https://github.com/mat148/DSE-Pocket-Bookcases/releases/tag/v4.0.0-alpha.4) or update the installed mod using its version icon. Review the package and enable it. Choose **Launch game** in DSE, then **Start DSE** at the main menu before loading a character. Launching directly through Steam skips the recipe. No separate Dredmor mod launcher entry is needed.
 
 2. At the Smithing anvil, combine one Iron Ingot and one Hefty Stick.
-   Leave a free inventory slot. The item uses the slotless sleeve
+   Carry the smithing kit and leave a free inventory slot. The item uses the slotless sleeve
    type to keep cases separate. DSE shows Storage without a star rating.
 3. Drop a Bookcase on an empty adjacent tile in the Pocket Dimension.
    Click a clear adjacent square with the case in hand. The arrival
