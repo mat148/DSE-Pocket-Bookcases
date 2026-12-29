@@ -33,3 +33,64 @@ It can omit the native mod from the save and prevent reloading.
    removing DSE. Avoid selling or destroying a loaded case.
 
 Equipped items, merchandise and items DSE cannot identify are unavailable. Store whole stacks. The game saves contents with the Pocket Dimension. A placed case blocks walking while DSE is active. Pick it up to clear the square.
+
+## Verify storage before relying on it
+
+Give two cases different names. Move one inexpensive stack into each. Record the names, counts and locations. Move one loaded case to your backpack, save while connected and wait for confirmation. Restart with both packages enabled. Place the carried case again and verify both stacks. Repeat with a transfer between the cases and check the total before and after reloading.
+
+| Symptom | First check |
+| --- | --- |
+| Recipe missing | Confirm the native ZIP is enabled in Dredmor, check the Smithing anvil and use the correct character |
+| Case stays an item | Check the Pocket Dimension, adjacent empty ground, reserved arrival tile and DSE connection |
+| Transfer refused | Empty the cursor, check the destination and confirm the item is eligible |
+| Missing contents or inconsistent storage | Stop transfers. Preserve the entire slot and DSE Data. Check the matching recovery archive before saving again |
+
+## Updating and removing
+
+Keep the native package associated with existing modded saves. Before changing either package, back up the slot and DSE Data together. Empty every case before disabling storage. If the game requires the native package to reload, keep it enabled or restore a complete pre-mod save. Do not merge individual level files or checkpoints. See [save recovery](https://github.com/mat148/DSE/blob/main/docs/START%20HERE.txt).
+
+## How the two parts fit
+
+The [Lua entry point](main.lua) requests storage.bookcase and registers Bookcase with DSE. The [item definition](native/mod/itemDB.xml) and [recipe](native/mod/craftDB.xml) belong to the game. DSE supplies the interactive window, transfers and placement behavior. Keep the registered name and native item definition consistent.
+
+## Package from source
+
+Use [DSE 0.38 alpha](https://github.com/mat148/DSE) with an independent backup and a disposable character. From this repository's root, create a ZIP with the following files at its top level. Use a fresh output file to avoid retaining old entries.
+
+**Windows PowerShell**
+
+```powershell
+Compress-Archive -Path dse.json, main.lua, README.md -DestinationPath Pocket-Bookcases-3.5.4.zip
+```
+
+**macOS or Linux**
+
+```sh
+zip -X Pocket-Bookcases-3.5.4.zip dse.json main.lua README.md
+```
+
+In DSE select **Add ZIP**, choose `Pocket-Bookcases-3.5.4.zip`, inspect **Details** and enable the package. Start monitoring at the main menu. To work from source instead, copy those same files into `Mods/pocket-bookcases` and refresh. Keep just one installation per ID.
+
+### Native companion required
+
+Build the second ZIP from inside native so mod and items are at its root. Keep the two ZIPs separate. Dredmor reads PocketBookcases.zip. DSE reads Pocket-Bookcases-3.5.4.zip.
+
+**Windows PowerShell**
+
+```powershell
+Push-Location native
+Compress-Archive -Path mod, items -DestinationPath ../PocketBookcases.zip
+Pop-Location
+```
+
+**macOS or Linux**
+
+```sh
+(cd native && zip -X ../PocketBookcases.zip mod/mod.xml mod/itemDB.xml mod/craftDB.xml items/dse_bookcase.png)
+```
+
+On CrossOver use the Windows Documents path inside the Steam bottle. Enable the native companion before creating the character.
+
+## Contributing
+
+Keep changes scoped to this mod. Explain any new permission in your pull request. Test a fresh installation and a save/reload cycle. Report the DSE and game versions, DLC, platform and observed behavior. Keep personal data and game files out of the repository. For problems shared by multiple mods, see the [DSE contribution guide](https://github.com/mat148/DSE/blob/main/CONTRIBUTING.md).
