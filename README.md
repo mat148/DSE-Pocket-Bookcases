@@ -1,5 +1,9 @@
 # Pocket Bookcases 3.5.4
 
+Pocket Bookcases is a personal gameplay mod by mat148 for Dungeons of Dredmor. Craft a 48-slot bookcase, place it in the Pocket Dimension and rename it to organize your items. Pick it up and move it without emptying it.
+
+## Getting started
+
 Use DSE 0.38 alpha and the companion Dredmor ZIP. Use a disposable character for this alpha.
 
 Install Pocket-Bookcases-3.5.4.zip with Add ZIP in DSE.
