@@ -1,0 +1,7 @@
+<itemDB>
+  <item name="Bookcase (Unlabeled)" iconFile="items/dse_bookcase.png" special="1" craftoutput="1">
+    <armour level="1" type="sleeve"/>
+    <price amount="100"/>
+    <description text="Some assembly required. Place on empty ground in your Pocket Dimension with DSE for permanent storage. Holds 48 stacks."/>
+  </item>
+</itemDB>
