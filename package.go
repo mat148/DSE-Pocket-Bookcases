@@ -44,7 +44,7 @@ func main() {
 	}
 	b := archive(files)
 	sum := fmt.Sprintf("%x", sha256.Sum256(b))
-	const name = "Pocket-Bookcases-4.0.0-alpha.2.zip"
+	const name = "Pocket-Bookcases-4.0.0-alpha.3.zip"
 	must(os.WriteFile(name, b, 0644))
 	fmt.Println(sum, name)
 }

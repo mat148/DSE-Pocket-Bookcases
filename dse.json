@@ -2,10 +2,11 @@
   "api": 1,
   "id": "pocket-bookcases",
   "name": "Pocket Bookcases",
-  "version": "4.0.0-alpha.2",
-  "author": "DSE",
+  "version": "4.0.0-alpha.3",
+  "author": "mat148",
   "description": "Craft a 48-slot storage container at the anvil with an Iron Ingot and a Hefty Stick. Place it in the Pocket Dimension. Requires the isolated DSE Content test profile.",
   "permissions": [
     "storage.container"
-  ]
+  ],
+  "url": "https://github.com/mat148/DSE-Pocket-Bookcases"
 }

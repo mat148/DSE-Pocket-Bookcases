@@ -1,8 +1,16 @@
-# Pocket Bookcases 4.0.0-alpha.2
+# Pocket Bookcases 4.0.0-alpha.3
 
-This mod supplies the item, anvil recipe, artwork and Lua registration in one DSE ZIP. It uses the generic storage API in DSE 0.39.0-alpha.2. Use a new disposable character in the prepared CrossOver profile. Keep Steam campaigns separate.
+This mod supplies the item, anvil recipe, artwork and Lua registration in one DSE ZIP. It uses the generic storage API in DSE 0.39.0-alpha.2 or later. Use a new disposable character in the prepared CrossOver profile. Keep Steam campaigns separate.
 
-1. Choose **Content test** in DSE.app. Add the ZIP, enable it and click **Launch game**. Choose **Start DSE** at the main menu. Create a fresh character. Keep the same content enabled when reloading. No Dredmor mod launcher entry is required.
+**Offline development preview only.** Requires Conquest of the Wizardlands and a [prepared CrossOver Content test profile](https://github.com/mat148/DSE/blob/main/docs/PLAYTEST-039.md). A normal Steam launch cannot load this recipe. Back up saves and DSE Data together. Keep the exact package with its saves. Full transfer and recovery testing on this content path remains pending.
+
+## Get the mod
+
+In the isolated profile only, use **Add ZIP** with the [built package](BUILD.md). Inspect **Details** before enabling. Use the refresh icon to check the public repository. Version checks include prereleases. Keep the old ZIP before updating manually.
+
+See [DSE safety and reporting](https://github.com/mat148/DSE/blob/main/SECURITY.md).
+
+1. With DSE closed, run `open ~/Applications/DSE.app --args --content-preview` from Terminal. Add the ZIP, enable it and click **Launch game**. Choose **Start DSE** at the main menu. Create a fresh character. Keep the same content enabled when reloading. No Dredmor mod launcher entry is required.
 
 2. At the Smithing anvil, combine one Iron Ingot and one Hefty Stick.
    Leave a free inventory slot. The item uses the slotless sleeve
