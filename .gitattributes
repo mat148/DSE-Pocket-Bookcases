@@ -1,0 +1,4 @@
+README.md text eol=lf
+*.xml text eol=lf
+*.json text eol=lf
+*.lua text eol=lf

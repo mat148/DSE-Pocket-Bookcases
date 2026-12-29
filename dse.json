@@ -2,8 +2,10 @@
   "api": 1,
   "id": "pocket-bookcases",
   "name": "Pocket Bookcases",
-  "version": "3.5.4",
+  "version": "4.0.0-alpha.1",
   "author": "DSE",
-  "description": "Enable Pocket Bookcases in Dredmor too. Smith a Bookcase from one Iron Ingot and one Hefty Stick. Place it in the Pocket Dimension for 48 slots. Rename or pick up a full case from its title bar.",
-  "permissions": ["storage.bookcase"]
+  "description": "DSE-only CrossOver preview. Use the isolated Bookcases test in DSE.app. At the anvil combine one Iron Ingot and one Hefty Stick. Place in the Pocket Dimension for 48 slots. Keep the same DSE content active when reloading.",
+  "permissions": [
+    "storage.bookcase"
+  ]
 }
