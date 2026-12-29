@@ -2,10 +2,10 @@
   "api": 1,
   "id": "pocket-bookcases",
   "name": "Pocket Bookcases",
-  "version": "4.0.0-alpha.1",
+  "version": "4.0.0-alpha.2",
   "author": "DSE",
-  "description": "DSE-only CrossOver preview. Use the isolated Bookcases test in DSE.app. At the anvil combine one Iron Ingot and one Hefty Stick. Place in the Pocket Dimension for 48 slots. Keep the same DSE content active when reloading.",
+  "description": "Craft a 48-slot storage container at the anvil with an Iron Ingot and a Hefty Stick. Place it in the Pocket Dimension. Requires the isolated DSE Content test profile.",
   "permissions": [
-    "storage.bookcase"
+    "storage.container"
   ]
 }

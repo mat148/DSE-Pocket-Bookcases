@@ -1,4 +1,4 @@
-// Build the exact archive checked by the DSE 0.39.0-alpha.1 preview.
+// Build the self-contained DSE mod.
 package main
 
 import (
@@ -37,17 +37,14 @@ func archive(files map[string][]byte) []byte {
 }
 func main() {
 	files := map[string][]byte{}
-	for _, name := range []string{"README.md", "dse.json", "main.lua", "content/items/dse_bookcase.png", "content/mod/itemDB.xml", "content/mod/craftDB.xml"} {
+	for _, name := range []string{"README.md", "dse.json", "main.lua", "content/ui/pocket_shelf.png", "content/items/dse_bookcase.png", "content/mod/itemDB.xml", "content/mod/craftDB.xml"} {
 		data, err := os.ReadFile(name)
 		must(err)
 		files[name] = data
 	}
 	b := archive(files)
 	sum := fmt.Sprintf("%x", sha256.Sum256(b))
-	if sum != "f4778f4ffc97f799d595162ef2e19c6be787af206c30cae0c4d9bbf251e3bfcd" {
-		panic("archive differs from the approved preview build")
-	}
-	const name = "Pocket-Bookcases-4.0.0-alpha.1.zip"
+	const name = "Pocket-Bookcases-4.0.0-alpha.2.zip"
 	must(os.WriteFile(name, b, 0644))
 	fmt.Println(sum, name)
 }

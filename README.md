@@ -1,8 +1,8 @@
-# Pocket Bookcases 4.0.0-alpha.1
+# Pocket Bookcases 4.0.0-alpha.2
 
-This private CrossOver preview uses one DSE ZIP containing Lua, the item, recipe and artwork. No separate Dredmor mod is required. Use the Bookcases test in DSE.app with the dedicated offline test profile. The regular Steam launch does not load this preview. Do not open preview saves without their matching DSE content. Older modded saves are unverified.
+This mod supplies the item, anvil recipe, artwork and Lua registration in one DSE ZIP. It uses the generic storage API in DSE 0.39.0-alpha.2. Use a new disposable character in the prepared CrossOver profile. Keep Steam campaigns separate.
 
-1. Choose Start DSE, load QATiles, and wait for the item detection message. The prepared character has the ingredients and an anvil.
+1. Choose **Content test** in DSE.app. Add the ZIP, enable it and click **Launch game**. Choose **Start DSE** at the main menu. Create a fresh character. Keep the same content enabled when reloading. No Dredmor mod launcher entry is required.
 
 2. At the Smithing anvil, combine one Iron Ingot and one Hefty Stick.
    Leave a free inventory slot. The item uses the slotless sleeve

@@ -1,5 +1,5 @@
-# Build the single ZIP
+# Build the DSE package
 
-Use Go 1.26.12 and run `go run package.go` from this checkout. It verifies the exact archive digest before writing `Pocket-Bookcases-4.0.0-alpha.1.zip`. GitHub’s automatic source archive has a different layout and digest. The README is part of the approved package.
+Run `go run package.go` from this checkout. The builder creates `Pocket-Bookcases-4.0.0-alpha.2.zip` and prints its SHA-256 for distribution. DSE reviews the package contents when you enable it. Editing the recipe or art requires a new mod package and a fresh test profile if saves exist.
 
-This preview only works in the [prepared DSE 0.39 offline test profile](https://github.com/mat148/DSE/blob/v0.39.0-alpha.1/docs/PLAYTEST-039.md). Keep the ZIP intact. No separate Dredmor mod is required. Do not migrate existing characters or enable this build for normal Steam play.
+Use the [offline DSE profile](https://github.com/mat148/DSE/blob/main/docs/PLAYTEST-039.md). The recipe lives in content/mod/craftDB.xml. The item and icon are defined by content/mod/itemDB.xml. The Lua registration selects the panel from content/ui and a sprite from the player's installation.
