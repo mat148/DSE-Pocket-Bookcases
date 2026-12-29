@@ -37,7 +37,7 @@ func archive(files map[string][]byte) []byte {
 }
 func main() {
 	files := map[string][]byte{}
-	for _, name := range []string{"README.md", "dse.json", "main.lua", "content/ui/pocket_shelf.png", "content/items/dse_bookcase.png", "content/mod/itemDB.xml", "content/mod/craftDB.xml"} {
+	for _, name := range []string{"LICENSE", "README.md", "dse.json", "main.lua", "content/ui/pocket_shelf.png", "content/items/dse_bookcase.png", "content/mod/itemDB.xml", "content/mod/craftDB.xml"} {
 		data, err := os.ReadFile(name)
 		must(err)
 		files[name] = data

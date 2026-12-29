@@ -25,3 +25,7 @@ This mod supplies the item, anvil recipe, artwork and Lua registration in one DS
    persist. Slot order and window position can reset.
 
 Keep this save isolated. Save while DSE is connected and wait for confirmation before stopping DSE.
+
+## License
+
+Original code and documentation are available under the [MIT License](LICENSE). Keep the copyright and license notice with copies or substantial portions of the software. Artwork is excluded from this grant. Confirm permission before redistributing it. Dungeons of Dredmor and third-party materials remain subject to their own terms.
