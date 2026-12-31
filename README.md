@@ -1,36 +1,44 @@
 # Pocket Bookcases 4.0.0-alpha.4
 
-Craft a portable 48-slot bookcase and place it in the Pocket Dimension. The item, anvil recipe, artwork and Lua registration ship together in one ZIP. Requires Conquest of the Wizardlands.
+Craft a portable bookcase with 48 storage slots. Place it in the Pocket Dimension, name it and pick it up again with everything inside. Requires **Conquest of the Wizardlands**.
 
-## Get the mod
+[Download Pocket Bookcases](https://github.com/mat148/DSE-Pocket-Bookcases/releases/tag/v4.0.0-alpha.4) · [Download DSE 0.40.0-alpha.12](https://github.com/mat148/DSE/releases/tag/v0.40.0-alpha.12)
 
-Use [DSE 0.40.0-alpha.3](https://github.com/mat148/DSE/releases/tag/v0.40.0-alpha.3) for automatic recipe migration on supported existing saves. This release updates the instructions and mod description. The recipe and gameplay files are unchanged from alpha.3.
+> **Experimental save support.** Pause Steam Cloud and test on a separate profile with copied saves. Back up the entire Dredmor profile, Mods and DSE Data together. DSE can update recipes across supported saves before you select a character. Creating a new character in your usual profile does not isolate your existing saves.
 
-**Experimental campaign support.** Pause Steam Cloud, use copied saves and back up your profile, Mods and DSE Data together. DSE checks all supported characters before launch. Keep the same native packages enabled when reloading. Read the [campaign guide](https://github.com/mat148/DSE/blob/main/docs/CAMPAIGNS.md) before upgrading.
+## Install and launch
 
-1. Close Dredmor. In DSE, use **Add ZIP** with the [Pocket Bookcases player ZIP](https://github.com/mat148/DSE-Pocket-Bookcases/releases/tag/v4.0.0-alpha.4) or update the installed mod using its version icon. Review the package and enable it. Choose **Launch game** in DSE, then **Start DSE** at the main menu before loading a character. Launching directly through Steam skips the recipe. No separate Dredmor mod launcher entry is needed.
+1. [Set up DSE](https://github.com/mat148/DSE/blob/main/docs/PLAYERS.md) and close Dredmor. Under **Assets** on the mod release page, download `Pocket-Bookcases-4.0.0-alpha.4.zip`. Leave it zipped.
+2. In DSE choose **Add ZIP**, review **Details** and enable **Pocket Bookcases**. One ZIP includes the item, recipe, artwork and Lua script. There is no separate entry to enable in Dredmor’s mod launcher.
+3. Choose **Launch game** in DSE every time. Wait for the backup check before loading a character. DSE connects automatically. Starting through Steam and clicking **Connect** later skips the item and recipe.
 
-2. At the Smithing anvil, combine one Iron Ingot and one Hefty Stick.
-   Carry the smithing kit and leave a free inventory slot. The item uses the slotless sleeve
-   type to keep cases separate. DSE shows Storage without a star rating.
-3. Drop a Bookcase on an empty adjacent tile in the Pocket Dimension.
-   Click a clear adjacent square with the case in hand. The arrival
-   square is reserved. Placement costs one turn with default controls.
-   If Wait is rebound, use your Wait key to confirm.
-   Click each case to open its own 48 slots. Sort orders stacks by name.
-   Hover on the floor or in the default 1x backpack to see the name.
-   Hover over a stored item with an empty hand for its inventory tooltip.
-   Drag the title bar to move the window. Use the gold X or Esc to close.
-   Rename and Pick up sit on the left. Sort sits on the right.
-4. Press I to open your regular backpack. Click a stack there or on the
-   hotbar, then click an empty case slot. Reverse those clicks to withdraw.
-   Use Rename and press Enter to save up to 11 ASCII characters except #.
-5. With an empty hand, click Pick up. Put the loaded case in your bag
-   or drop it on a new adjacent tile. No nested cases.
-   Placement, pickup and transfers cost turns. The contents and name
-   persist. Slot order and window position can reset.
+## Craft and place
 
-Keep this save isolated. Save while DSE is connected and wait for confirmation before stopping DSE.
+Open **Crafting** and select the smithing anvil. Carry the smithing kit, **one Iron Ingot** and **one Hefty Stick**. Leave a free inventory slot for the bookcase. No Smithing skill points are required.
+
+In the Pocket Dimension, click the bookcase in your backpack and then an empty adjacent tile. Leave the arrival square free. Placement costs a turn. If you changed the Wait binding, use your Wait key to confirm placement.
+
+## Use a bookcase
+
+| Action | How |
+| --- | --- |
+| Open or move a window | Click a placed bookcase. Drag its title bar. You can open several cases. Close with the gold X or Esc. |
+| Store or withdraw | Press **I** for your backpack. Click a stack in the backpack or hotbar, then an empty bookcase slot. Reverse the clicks to withdraw. |
+| Inspect | Hover over a stored item with an empty hand. Hover over a placed or carried case to see its name. Use the default 1× interface. |
+| Rename or sort | Choose **Rename**, type up to 11 ASCII characters excluding `#`, then press Enter. **Sort** orders stacks by name. |
+| Move a case | With an empty hand, choose **Pick up**. Put the case in your bag or place it on another free adjacent tile. Cases cannot go inside other cases. |
+
+Pickup and transfers cost turns. Names and contents persist. Window positions and slot order can reset.
+
+## Save, update or remove
+
+Save while connected, wait for **Mod data saved**, then quit Dredmor before closing DSE. If the game or DSE exits unexpectedly, [check recovery](https://github.com/mat148/DSE/blob/main/docs/PLAYERS.md#recover-a-save) before saving again.
+
+- **Recipe missing?** Close Dredmor, confirm the mod is enabled and use **Launch game**. Check the anvil tab and crafting filters. If migration stops, keep the original packages and follow the [campaign guide](https://github.com/mat148/DSE/blob/main/docs/CAMPAIGNS.md).
+- **Updating?** Back up first. With the game closed and monitoring stopped, use the icon beside the mod version. Review the update and enable the mod again. Alpha.4 has the same recipe and gameplay files as alpha.3.
+- **Removing?** Empty your cases first. Even an empty case can keep a save dependent on the mod. Dropping it or moving it to another floor does not remove that dependency. Disable the mod, keep its ZIP installed and choose **Launch game**. If DSE blocks removal, re-enable the original package. Read the [removal guide](https://github.com/mat148/DSE/blob/main/docs/CAMPAIGNS.md#removing-native-mods) before deleting any files.
+
+For source builds, see [BUILD.md](BUILD.md).
 
 ## License
 
